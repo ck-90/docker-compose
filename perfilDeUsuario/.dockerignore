@@ -1,0 +1,16 @@
+vendor
+node_modules
+npm-debug.log
+yarn-error.log
+.DS_Store
+.git
+.gitignore
+.env
+.env.local
+storage/app
+storage/framework/cache/data
+storage/framework/sessions
+storage/framework/testing
+storage/framework/views
+public/storage
+**/tests
